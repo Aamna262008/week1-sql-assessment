@@ -59,7 +59,7 @@ WHERE  Duration_Weeks BETWEEN 4 AND 12;
 
 -- Query 13: Change one student's email address
 UPDATE Students
-SET email='eshal@alpha.edu.pk'
+SET email='eshal.new@example.com'
 WHERE student_id=3;
 
 -- Proof of the change
@@ -98,17 +98,17 @@ FROM Enrollments
 WHERE Enrollment_ID=3;
 
 -- Query 17 (Part 1): Add a temporary student
-INSERT INTO Students(first_name,last_name,age,city) VALUES
-('temp','student',17,'Karachi');
+INSERT INTO Students(first_name,last_name,email,age,city) VALUES
+('temp','student','ts@example.com',17,'Karachi');
 
 -- Query 17 (Part 2): Show the temporary student
 SELECT *
 FROM Students
-WHERE student_id=11;
+WHERE email='ts@example.com';
 
 -- Query 17 (Part 3): Delete the temporary student
 DELETE FROM Students
-WHERE student_id=11;
+WHERE email='ts@example.com';
 
 -- Query 17 (Part 4): Show that the student is removed
 SELECT * 
@@ -123,12 +123,17 @@ SELECT AVG(age) AS Average_Age
 FROM Students;
 
 -- Query 20: Find the cheapest course
-SELECT Course_Name, MIN(Fee) AS Cheapest_Course
-FROM Courses;
+SELECT Course_Name,Fee
+FROM Courses
+ORDER BY Fee ASC
+LIMIT 1;
 
 -- Query 21: Find the most expensive course
-SELECT Course_Name, MAX(Fee) AS Most_Expensive_Course
-FROM Courses;
+SELECT Course_Name,Fee
+FROM Courses
+ORDER BY Fee DESC
+LIMIT 1;
+-- Ties (Queries 20 and 21): LIMIT 1 shows only one course, and we cannot be sure which one
 
 -- Query 22: Find the total value of all course fees
 SELECT SUM(Fee) AS Total_Fees

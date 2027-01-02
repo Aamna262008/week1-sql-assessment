@@ -1,19 +1,19 @@
 INSERT INTO Students(first_name,last_name,email,age,city) VALUES 
-('Sarah','Syed','sara1@gmail.com',17,'Karachi'),
-('Aamna','Faisal','AamnaFaisal2601@gmail.com',19,'Karachi'),
-('Eshal','Khurram','eshal@yahoo.com',18,'Islamabad'),
-('Muhammad','Mustafa','M.m@hotmail.com',18,'Lahore'),
-('Abdullah','Khurram','Abdullah@gmail.com',18,'Faisalabad'),
-('Maria','Syed','maria1315@hotmail.com',16,'Islamabad'),
-('Ali','Khan','AK@gmail.com',21,'Lahore'),
-('Marium','Sheikh','marium123564@gmail.com',18,'Islamabad'),
-('Sarah','Khan','sarah1@yahoo.com',18,'Lahore'),
-('Maya','Linn','maya@yahoo.com',20,'London');
+('Sarah','Syed','sara1@example.com',17,'Karachi'),
+('Aamna','Faisal','aamna@example.com',19,'Karachi'),
+('Eshal','Khurram','eshal@example.com',18,'Islamabad'),
+('Muhammad','Mustafa','M.m@example.com',18,'Lahore'),
+('Abdullah','Khurram','Abdullah@example.com',18,'Faisalabad'),
+('Maria','Syed','maria1315@example.com',16,'Islamabad'),
+('Ali','Khan','AK@example.com',21,'Lahore'),
+('Marium','Sheikh','marium123564@example.com',18,'Islamabad'),
+('Sarah','Khan','sarah1@example.com',18,'Lahore'),
+('Maya','Linn','maya@example.com',20,'London');
 
 INSERT INTO Instructors(first_name,last_name,email,specialization) VALUES
-('Ubaidullah','Sheikh','ubaidullah@nu.edu.pk','Computer Science'),
-('Marium','Khan','marium@school.edu.pk','Mathematics'),
-('Abdullah','Ali','A.a@gmail.com','AI');
+('Ubaidullah','Sheikh','ubaidullah@example.com','Computer Science'),
+('Marium','Khan','marium@example.com','Mathematics'),
+('Abdullah','Ali','A.a@example.com','AI');
 
 INSERT INTO Courses(course_name, duration_weeks, fee, instructor_id) VALUES
 ('Python Programming',8,15000,1),
